@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I'm just a girl store</title>
+<meta name="claude:search" content="Online store for the I'm just a girl clothing brand: hoodies, a rider balaclava and a hoodie plus balaclava pack, priced in dirhams. Visitors browse the collection, watch the brand's animated episodes and fill in an order form that is sent on WhatsApp, paying cash on delivery. Soft blush pink and deep rose look with a script logo, like a fashion drop landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBF1F2,#1C1216);--card:light-dark(#FFFFFF,#2A1C22);--soft:light-dark(#F3DDE2,#3A2830);--ink:light-dark(#2A1A20,#F7E9EC);--mute:light-dark(#5A4048,#D7BEC5);--rose:light-dark(#8E3553,#F2A7BB);--onrose:light-dark(#FFFFFF,#2A1A20);--deep:#2A1A20;--blush:#F2B8C6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+h1,h2,h3{line-height:1.05;margin:0}
+a{color:var(--rose)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;font:700 15px Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.rose{background:var(--rose);color:var(--onrose)}
+.logo{font-family:'Great Vibes',cursive;font-weight:400;color:var(--rose);text-decoration:none;line-height:1}
+.kick{margin:0 0 8px;font-size:14px;font-weight:600;color:var(--rose)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+section{padding:72px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{background:var(--deep);color:#FBF1F2;text-align:center;font-size:13px;font-weight:600;padding:10px 16px}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+header nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;font-weight:600}
+header nav a{color:var(--ink);text-decoration:none;padding:10px 0}
+</style>
+<div class="bar">Free delivery across Morocco · Cash on delivery</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" style="font-size:38px">I'm just a girl</a>
+    <nav aria-label="Main">
+      <a href="#shop">Shop</a><a href="#pack">The pack</a><a href="#episodes">Episodes</a><a href="#meaning">The meaning</a>
+    </nav>
+    <a class="btn rose" href="#order" data-pick="hoodie">Order now</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;border-radius:28px;overflow:hidden;min-height:min(78vh,640px);display:flex;align-items:flex-end;background:var(--deep)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease,transform 6s ease-out}
+.hero img.on{opacity:1;transform:scale(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,10,16,0) 35%,rgba(20,10,16,.85) 100%)}
+.hero .txt{position:relative;z-index:1;padding:clamp(24px,5vw,56px);max-width:720px;color:#FFF7F8}
+.hero h1{font-size:clamp(40px,6.4vw,66px);font-weight:800}
+.hero p{font-size:18px;margin:18px 0 26px;max-width:520px}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ghost{border:1.5px solid #FFF7F8;color:#FFF7F8;background:transparent}
+.hero .light{background:#FFF7F8;color:#2A1A20}
+.ctrl{position:absolute;z-index:2;right:20px;bottom:20px;display:flex;align-items:center;gap:4px}
+.ctrl button{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,247,248,.7);background:rgba(20,10,16,.4);color:#FFF7F8;cursor:pointer;font-size:18px}
+.ctrl .dot{width:26px;border:0;background:transparent;padding:0;display:grid;place-items:center}
+.ctrl .dot span{display:block;width:8px;height:8px;border-radius:9px;background:rgba(255,247,248,.55);transition:width .4s}
+.ctrl .dot[aria-pressed=true] span{width:24px;background:#FFF7F8}
+@media(max-width:640px){.ctrl{position:relative;right:auto;bottom:auto;justify-content:center;padding:0 0 18px;width:100%}.hero{flex-direction:column;justify-content:flex-end}}
+</style>
+<div class="wrap" id="top">
+  <div class="hero" aria-roledescription="carousel" aria-label="Salma in the collection">
+    <img class="on" src="img/hero_pose.webp" alt="Salma in the pink balaclava doing her signature pose at a night checkpoint" style="object-position:40% 30%">
+    <img src="img/ep3_balaclava.webp" alt="Salma pulling up the pink balaclava at a gas station" style="object-position:45% 20%">
+    <img src="img/ep1_still.webp" alt="Salma in the dusty pink hoodie doing the signature pose" style="object-position:50% 30%">
+    <img src="img/ep2_still.webp" alt="Salma in the black balaclava next to her motorbike at night" style="object-position:60% 40%">
+    <img src="img/ep3_reveal.webp" alt="Salma in the pink balaclava handing her card to an officer" style="object-position:55% 30%">
+    <div class="txt">
+      <h1>Soft look.<br>Big bike.<br>No permission.</h1>
+      <p>The hoodie and the rider balaclava worn by Salma. Made for the girl everyone underestimates.</p>
+      <div class="row"><a class="btn light" href="#shop">Shop the drop</a><a class="btn ghost" href="#episodes">Watch Salma</a></div>
+    </div>
+    <div class="ctrl" id="ctrl"><button type="button" id="prev" aria-label="Previous picture">‹</button><button type="button" id="next" aria-label="Next picture">›</button></div>
+  </div>
+</div>
+
+<style>
+.feat{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.feat .pic{flex:1 1 420px;background:var(--soft);border-radius:28px;display:grid;place-items:center;padding:40px;min-height:460px}
+.feat .pic img{max-width:100%;height:380px;object-fit:contain}
+.feat .info{flex:1 1 380px}
+h2{font-size:clamp(32px,4.4vw,46px);font-weight:800}
+.lead{font-size:17px;color:var(--mute);margin:16px 0 0}
+.price{font-size:28px;font-weight:800;margin:20px 0 0}
+.price small{font-size:15px;font-weight:500;color:var(--mute)}
+.sw{display:flex;gap:12px;margin:10px 0 26px}
+.sw button{width:48px;height:48px;border-radius:50%;border:3px solid transparent;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.sw button[aria-pressed=true]{border-color:var(--ink)}
+</style>
+<section>
+  <div class="wrap feat">
+    <div class="pic"><img id="featImg" src="img/balaclava_pink.webp" alt="The Rider Balaclava in pink"></div>
+    <div class="info">
+      <p class="kick">Featured</p>
+      <h2>The Rider Balaclava</h2>
+      <p class="lead">Moulded mouth guard, embroidered wing logo and the "I'm just a girl" script. Pull it up, put the helmet on, ride.</p>
+      <p class="price">249 dh <small>· One size fits all</small></p>
+      <p style="margin:22px 0 0;font-size:14px;font-weight:600">Colour: <span id="featName">Pink</span></p>
+      <div class="sw" id="featSw">
+        <button type="button" aria-label="Pink" aria-pressed="true" data-c="Pink" style="background:#E9A9B6"></button>
+        <button type="button" aria-label="Black" aria-pressed="false" data-c="Black" style="background:#1E1A1C"></button>
+      </div>
+      <a class="btn rose" href="#order" id="featOrder" data-pick="balaclava" data-color="Pink">Order now · pay on delivery</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.pack{background:var(--deep);color:#FBF1F2;border-radius:28px;padding:clamp(24px,4vw,48px);display:flex;flex-wrap:wrap;gap:36px;align-items:center}
+.pack .kick{color:var(--blush)}
+.pack .lead{color:#E8D3D8}
+.pack .opts{flex:1 1 480px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pack .opt{background:#F3DDE2;color:#2A1A20;border-radius:20px;padding:18px;text-align:center;text-decoration:none;font-weight:700}
+.pack .opt.dk{background:#E6DEE1}
+.pack .imgs{display:flex;align-items:flex-end;justify-content:center;gap:4px;height:190px;margin-bottom:12px}
+.pack .imgs img:first-child{height:180px;max-width:58%;object-fit:contain}
+.pack .imgs img:last-child{height:140px;max-width:40%;object-fit:contain}
+.pack .light{background:#FFF7F8;color:#2A1A20}
+</style>
+<section id="pack" style="padding-top:24px">
+  <div class="wrap">
+    <div class="pack">
+      <div style="flex:1 1 320px">
+        <p class="kick">The Rider Pack</p>
+        <h2>Hoodie + balaclava, same colour</h2>
+        <p class="lead">The full Salma look in one order, and you save 49 dh. Pick your hoodie size; the balaclava is one size.</p>
+        <p class="price">549 dh <small style="color:#D7BEC5;text-decoration:line-through">598 dh</small></p>
+        <a class="btn light" href="#order" data-pick="pack" data-color="Pink" style="margin-top:22px">Order the pack</a>
+      </div>
+      <div class="opts">
+        <a class="opt" href="#order" data-pick="pack" data-color="Pink"><div class="imgs"><img src="img/hoodie_dusty.webp" alt="Dusty pink hoodie"><img src="img/balaclava_pink.webp" alt="Pink balaclava"></div>Pink pack</a>
+        <a class="opt dk" href="#order" data-pick="pack" data-color="Black"><div class="imgs"><img src="img/hoodie_black.webp" alt="Black hoodie"><img src="img/balaclava_black.webp" alt="Black balaclava"></div>Black pack</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:18px}
+.card{background:var(--card);border-radius:22px;padding:16px;display:flex;flex-direction:column}
+.card .ph{background:light-dark(#F7E8EB,#3A2830);border-radius:16px;height:230px;display:grid;place-items:center;padding:16px}
+.card .ph img{max-width:100%;max-height:100%;object-fit:contain}
+.card h3{font-size:16px;margin:14px 0 2px}
+.card p{margin:0;font-size:14px;color:var(--mute)}
+.card .pr{font-weight:700;color:var(--rose);font-size:16px;margin:8px 0 12px}
+.card .btn{min-height:44px;font-size:14px;margin-top:auto}
+</style>
+<section id="shop" style="padding-top:48px">
+  <div class="wrap">
+    <div class="head"><h2>The collection</h2><p style="margin:0;color:var(--mute)">Hoodies XS to XXL · Balaclava one size</p></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+#episodes{background:var(--deep);color:#FBF1F2}
+#episodes .kick{color:var(--blush)}
+.eps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px;margin-top:32px}
+.ep img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;display:block}
+.ep h3{font-size:20px;margin:14px 0 4px}
+.ep p{margin:0;color:#E8D3D8;font-size:15px}
+.ep .n{color:var(--blush);font-size:14px;font-weight:600;margin-top:14px}
+</style>
+<section id="episodes">
+  <div class="wrap">
+    <p class="kick">The series</p>
+    <h2>Watch Salma</h2>
+    <p style="margin:14px 0 0;max-width:620px;color:#E8D3D8;font-size:17px">Three short episodes in Darija. Everyone thinks she's just a girl, until she shows them.</p>
+    <div class="eps" id="eps"></div>
+  </div>
+</section>
+
+<style>
+.mean{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.mean img{flex:1 1 420px;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px}
+.mean .t{flex:1 1 380px}
+</style>
+<section id="meaning">
+  <div class="wrap mean">
+    <img src="img/ep1_still.webp" alt="Salma in the dusty pink hoodie doing the signature pose" loading="lazy">
+    <div class="t">
+      <p class="kick">The meaning</p>
+      <h2 class="logo" style="font-size:clamp(52px,7vw,76px)">I'm just a girl</h2>
+      <p class="lead" style="font-size:18px">They say it to make you small. We wear it as a wink. Soft colours, hands under the chin, and a full tank. Being "just a girl" never stopped anyone from doing exactly what she wanted.</p>
+      <p class="lead">The hands on every piece are Salma's signature pose: flat palms, fingertips touching under the chin.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.order{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.steps{flex:1 1 300px;display:grid;gap:14px}
+.step{background:var(--card);border-radius:20px;padding:22px}
+.step b{display:block;font-size:18px;margin-bottom:4px}
+.step span{color:var(--mute);font-size:15px}
+form{flex:1.4 1 460px;background:var(--card);border-radius:24px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+form .full{grid-column:1/-1}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px Poppins,sans-serif;min-height:48px;padding:10px 14px;border-radius:14px;border:1.5px solid light-dark(#E3C9D0,#5A4048);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:80px;resize:vertical}
+.tot{display:flex;justify-content:space-between;align-items:center;font-size:20px;font-weight:800;padding-top:6px;border-top:1.5px solid light-dark(#F0DCE1,#3A2830)}
+.err{color:light-dark(#B0203C,#FF9AAE);font-size:14px;min-height:20px;margin:0}
+#done{display:none;background:var(--soft);border-radius:18px;padding:20px}
+#done pre{white-space:pre-wrap;font:14px/1.5 Poppins,sans-serif;margin:10px 0 16px;background:var(--card);padding:14px;border-radius:12px}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="order" style="padding-top:24px">
+  <div class="wrap">
+    <h2 style="margin-bottom:28px">Order now, pay on delivery</h2>
+    <div class="order">
+      <div class="steps">
+        <div class="step"><b>1. Pick your piece</b><span>Choose the item, the colour and your size.</span></div>
+        <div class="step"><b>2. Send your order</b><span>Fill in the form and send it to us on WhatsApp. We call you to confirm.</span></div>
+        <div class="step"><b>3. Pay on delivery</b><span>Pay the delivery person in cash. No card needed. Free delivery across Morocco.</span></div>
+      </div>
+      <form id="f" novalidate>
+        <label class="full">Product<select id="product"></select></label>
+        <label>Colour<select id="color"></select></label>
+        <label id="sizeWrap">Hoodie size<select id="size"><option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select></label>
+        <label>Quantity<input id="qty" type="number" min="1" max="10" value="1" inputmode="numeric"></label>
+        <label>Full name<input id="name" autocomplete="name" placeholder="Your name"></label>
+        <label>Phone<input id="phone" type="tel" autocomplete="tel" placeholder="06 00 00 00 00"></label>
+        <label>City<input id="city" autocomplete="address-level2" placeholder="Casablanca"></label>
+        <label class="full">Address<input id="addr" autocomplete="street-address" placeholder="Street, building, neighbourhood"></label>
+        <label class="full">Note (optional)<textarea id="note" placeholder="Anything we should know"></textarea></label>
+        <div class="tot full"><span>Total</span><span id="total">349 dh</span></div>
+        <p class="err full" id="err" role="alert"></p>
+        <button class="btn rose full" type="submit">Review my order</button>
+        <div id="done" class="full" aria-live="polite">
+          <b>Your order is ready. Send it to us on WhatsApp:</b>
+          <pre id="summary"></pre>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <a class="btn rose" id="wa" href="#">Send on WhatsApp</a>
+            <button class="btn" type="button" id="copy" style="background:var(--card);color:var(--ink);border:1.5px solid var(--ink)">Copy order</button>
+          </div>
+          <p class="err" id="waNote" style="margin-top:10px"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#E8D3D8;padding:48px 0 28px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}
+footer a{color:#E8D3D8;display:block;padding:6px 0}
+footer b{color:#FBF1F2;display:block;margin-bottom:6px}
+</style>
+<footer>
+  <div class="wrap">
+    <div style="flex:1 1 260px"><span class="logo" style="font-size:38px;color:#F2B8C6">I'm just a girl</span><p style="margin:10px 0 0">Made in Morocco. Delivered everywhere in Morocco.</p></div>
+    <div><b>Help</b><a href="#order">How to order</a><a href="#order">Shipping &amp; delivery</a><a href="#order">Returns &amp; exchanges</a></div>
+    <div id="social"><b>Follow Salma</b></div>
+  </div>
+  <p class="wrap" style="margin-top:32px;color:#B89AA2">© 2026 I'm just a girl</p>
+</footer>
+
+<script>
+{
+// ===== Shop settings: put your WhatsApp number here (country code, digits only, e.g. 212612345678) =====
+const WA = '212708764881';
+const SOCIAL = [ ['Instagram','https://www.instagram.com/imjustagirl_ma/'], ['Facebook','https://www.facebook.com/profile.php?id=61597836158069'], ['TikTok',''] ]; // add each page's link
+
+const HOODIE = 349, BALA = 249, PACK = 549;
+const hoodies = [['Dusty pink','hoodie_dusty'],['Dark rose','hoodie_rose'],['White','hoodie_white'],['Gray','hoodie_gray'],['Black','hoodie_black']];
+const balas = [['Pink','balaclava_pink'],['Black','balaclava_black']];
+const PRODUCTS = {
+  hoodie:{label:'The Signature Hoodie', price:HOODIE, colors:hoodies.map(h=>h[0]), sized:true},
+  balaclava:{label:'The Rider Balaclava', price:BALA, colors:balas.map(b=>b[0]), sized:false},
+  pack:{label:'The Rider Pack (hoodie + balaclava)', price:PACK, colors:['Pink','Black'], sized:true}
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// collection
+const items = [...balas.map(([c,f])=>({k:'balaclava',c,f,name:'The Rider Balaclava',p:BALA})), ...hoodies.map(([c,f])=>({k:'hoodie',c,f,name:'The Signature Hoodie',p:HOODIE}))];
+$('grid').innerHTML = items.map(i=>`<div class="card"><div class="ph"><img src="img/${i.f}.webp" alt="${esc(i.name+' in '+i.c.toLowerCase())}" loading="lazy"></div><h3>${esc(i.name)}</h3><p>${esc(i.c)}</p><p class="pr">${i.p} dh</p><a class="btn rose" href="#order" data-pick="${i.k}" data-color="${esc(i.c)}">Order</a></div>`).join('');
+
+// episodes
+const eps = [['Episode 1',"Mom's dream",'The hoodie, and a trip nobody saw coming.','ep1_still'],['Episode 2','Chkoun ghadi ywesslek?','The black balaclava. She drives herself.','ep2_still'],['Episode 3','Daba tchouf','The pink balaclava. Gas station, then checkpoint.','ep3_balaclava']];
+$('eps').innerHTML = eps.map(e=>`<a class="ep" href="https://www.instagram.com/imjustagirl_ma/" style="text-decoration:none;color:inherit"><img src="img/${e[3]}.webp" alt="${esc(e[1])}" loading="lazy"><p class="n">${e[0]} · watch on Instagram</p><h3>${esc(e[1])}</h3><p>${esc(e[2])}</p></a>`).join('');
+
+// social links
+$('social').insertAdjacentHTML('beforeend', SOCIAL.map(([n,u])=>u?`<a href="${esc(u)}">${n}</a>`:`<span style="display:block;padding:6px 0;color:#B89AA2">${n} · coming soon</span>`).join(''));
+
+// hero slideshow
+const slides=[...document.querySelectorAll('.hero img')], ctrl=$('ctrl'); let cur=0, timer=null;
+slides.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='dot';b.setAttribute('aria-label','Show picture '+(i+1)+' of '+slides.length);b.innerHTML='<span></span>';b.onclick=()=>go(i);ctrl.insertBefore(b,$('next'))});
+const dots=[...ctrl.querySelectorAll('.dot')];
+function go(i){cur=(i+slides.length)%slides.length;slides.forEach((s,j)=>s.classList.toggle('on',j===cur));dots.forEach((d,j)=>d.setAttribute('aria-pressed',j===cur));sync()}
+const mq=matchMedia('(prefers-reduced-motion: reduce)');
+function sync(){clearInterval(timer);timer=mq.matches?null:setInterval(()=>go(cur+1),4500)}
+mq.addEventListener?.('change',sync);
+$('prev').onclick=()=>go(cur-1); $('next').onclick=()=>go(cur+1); go(0);
+
+// featured swatches
+$('featSw').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;[...$('featSw').children].forEach(x=>x.setAttribute('aria-pressed',x===b));$('featName').textContent=c;$('featImg').src='img/balaclava_'+c.toLowerCase()+'.webp';$('featImg').alt='The Rider Balaclava in '+c.toLowerCase();$('featOrder').dataset.color=c});
+
+// order form
+const P=$('product'),C=$('color'),S=$('size'),Q=$('qty');
+P.innerHTML=Object.entries(PRODUCTS).map(([k,v])=>`<option value="${k}">${esc(v.label)} · ${v.price} dh</option>`).join('');
+function fillColors(keep){const pr=PRODUCTS[P.value];C.innerHTML=pr.colors.map(c=>`<option>${esc(c)}</option>`).join('');if(keep&&pr.colors.includes(keep))C.value=keep;$('sizeWrap').style.display=pr.sized?'':'none';total()}
+function qty(){return Math.min(10,Math.max(1,parseInt(Q.value,10)||1))}
+function total(){$('total').textContent=(PRODUCTS[P.value].price*qty())+' dh'}
+P.onchange=()=>fillColors(C.value); Q.oninput=total; fillColors();
+document.addEventListener('click',e=>{const a=e.target.closest('[data-pick]');if(!a)return;P.value=a.dataset.pick;fillColors(a.dataset.color)});
+
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const need=[['name','your name'],['phone','your phone number'],['city','your city'],['addr','your address']];
+  const miss=need.filter(([id])=>!$(id).value.trim()).map(n=>n[1]);
+  const ph=$('phone').value.replace(/\D/g,'');
+  if(miss.length){$('err').textContent='Please add '+miss.join(', ')+'.';$('done').style.display='none';return}
+  if(ph.length<9){$('err').textContent='Please check your phone number.';return}
+  $('err').textContent='';
+  const pr=PRODUCTS[P.value], q=qty();
+  const lines=['New order – I\'m just a girl','',`Product: ${pr.label}`,`Colour: ${C.value}`];
+  if(pr.sized) lines.push(`Hoodie size: ${S.value}`);
+  lines.push(`Quantity: ${q}`,`Total: ${pr.price*q} dh (cash on delivery)`,'',`Name: ${$('name').value.trim()}`,`Phone: ${$('phone').value.trim()}`,`City: ${$('city').value.trim()}`,`Address: ${$('addr').value.trim()}`);
+  if($('note').value.trim()) lines.push(`Note: ${$('note').value.trim()}`);
+  const text=lines.join('\n');
+  $('summary').textContent=text;
+  $('done').style.display='block';
+  if(WA){$('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(text);$('wa').style.display='';$('waNote').textContent=''}
+  else{$('wa').style.display='none';$('waNote').textContent='The shop\'s WhatsApp number is not set yet.'}
+  $('done').scrollIntoView({block:'nearest'});
+});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('summary').textContent);$('copy').textContent='Copied'}catch(_){$('copy').textContent='Select the text to copy'}setTimeout(()=>$('copy').textContent='Copy order',2000)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
