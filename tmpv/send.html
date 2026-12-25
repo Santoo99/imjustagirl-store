@@ -1,4 +1,0 @@
-<!doctype html><meta charset="utf-8"><body>sending…<script>
-const f=new URLSearchParams(location.search).get('f')||'ep1.mp4';
-fetch(f).then(r=>r.blob()).then(b=>{(window.opener||parent).postMessage({ijag:f,blob:b},'*');document.body.textContent='sent '+b.size;});
-</script>
