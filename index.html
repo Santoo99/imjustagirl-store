@@ -103,6 +103,7 @@ h2{font-size:clamp(32px,4.4vw,46px);font-weight:800}
       <div class="sw" id="featSw">
         <button type="button" aria-label="Pink" aria-pressed="true" data-c="Pink" style="background:#E9A9B6"></button>
         <button type="button" aria-label="Black" aria-pressed="false" data-c="Black" style="background:#1E1A1C"></button>
+        <button type="button" aria-label="White" aria-pressed="false" data-c="White" style="background:#FFFFFF"></button>
       </div>
       <a class="btn rose" href="#order" id="featOrder" data-pick="balaclava" data-color="Pink">Order now · pay on delivery</a>
     </div>
@@ -113,12 +114,13 @@ h2{font-size:clamp(32px,4.4vw,46px);font-weight:800}
 .pack{background:var(--deep);color:#FBF1F2;border-radius:28px;padding:clamp(24px,4vw,48px);display:flex;flex-wrap:wrap;gap:36px;align-items:center}
 .pack .kick{color:var(--blush)}
 .pack .lead{color:#E8D3D8}
-.pack .opts{flex:1 1 480px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pack .opts{flex:1 1 520px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .pack .opt{background:#F3DDE2;color:#2A1A20;border-radius:20px;padding:18px;text-align:center;text-decoration:none;font-weight:700}
 .pack .opt.dk{background:#E6DEE1}
 .pack .imgs{display:flex;align-items:flex-end;justify-content:center;gap:4px;height:190px;margin-bottom:12px}
-.pack .imgs img:first-child{height:180px;max-width:58%;object-fit:contain}
-.pack .imgs img:last-child{height:140px;max-width:40%;object-fit:contain}
+.pack .imgs img:first-child{height:170px;max-width:60%;object-fit:contain}
+.pack .imgs img:last-child{height:130px;max-width:38%;object-fit:contain}
+.pack .opt.wh{background:#FFFFFF}
 .pack .light{background:#FFF7F8;color:#2A1A20}
 </style>
 <section id="pack" style="padding-top:24px">
@@ -134,6 +136,7 @@ h2{font-size:clamp(32px,4.4vw,46px);font-weight:800}
       <div class="opts">
         <a class="opt" href="#order" data-pick="pack" data-color="Pink"><div class="imgs"><img src="img/hoodie_dusty.webp" alt="Dusty pink hoodie"><img src="img/balaclava_pink.webp" alt="Pink balaclava"></div>Pink pack</a>
         <a class="opt dk" href="#order" data-pick="pack" data-color="Black"><div class="imgs"><img src="img/hoodie_black.webp" alt="Black hoodie"><img src="img/balaclava_black.webp" alt="Black balaclava"></div>Black pack</a>
+        <a class="opt wh" href="#order" data-pick="pack" data-color="White"><div class="imgs"><img src="img/hoodie_white.webp" alt="White hoodie"><img src="img/balaclava_white.webp" alt="White balaclava"></div>White pack <span style="display:block;font-size:12px;color:#B0446E">New</span></a>
       </div>
     </div>
   </div>
@@ -143,8 +146,8 @@ h2{font-size:clamp(32px,4.4vw,46px);font-weight:800}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:28px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:18px}
 .card{background:var(--card);border-radius:22px;padding:16px;display:flex;flex-direction:column}
-.card .ph{background:light-dark(#F7E8EB,#3A2830);border-radius:16px;height:230px;display:grid;place-items:center;padding:16px}
-.card .ph img{max-width:100%;max-height:100%;object-fit:contain}
+.card .ph{background:light-dark(#F7E8EB,#3A2830);border-radius:16px;height:230px;padding:14px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:contain;display:block}
 .card h3{font-size:16px;margin:14px 0 2px}
 .card p{margin:0;font-size:14px;color:var(--mute)}
 .card .pr{font-weight:700;color:var(--rose);font-size:16px;margin:8px 0 12px}
@@ -268,11 +271,11 @@ const SOCIAL = [ ['Instagram','https://www.instagram.com/imjustagirl_ma/'], ['Fa
 
 const HOODIE = 349, BALA = 249, PACK = 549;
 const hoodies = [['Dusty pink','hoodie_dusty'],['Dark rose','hoodie_rose'],['White','hoodie_white'],['Gray','hoodie_gray'],['Black','hoodie_black']];
-const balas = [['Pink','balaclava_pink'],['Black','balaclava_black']];
+const balas = [['White','balaclava_white'],['Pink','balaclava_pink'],['Black','balaclava_black']];
 const PRODUCTS = {
   hoodie:{label:'The Signature Hoodie', price:HOODIE, colors:hoodies.map(h=>h[0]), sized:true},
   balaclava:{label:'The Rider Balaclava', price:BALA, colors:balas.map(b=>b[0]), sized:false},
-  pack:{label:'The Rider Pack (hoodie + balaclava)', price:PACK, colors:['Pink','Black'], sized:true}
+  pack:{label:'The Rider Pack (hoodie + balaclava)', price:PACK, colors:['Pink','Black','White'], sized:true}
 };
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -282,8 +285,8 @@ const items = [...balas.map(([c,f])=>({k:'balaclava',c,f,name:'The Rider Balacla
 $('grid').innerHTML = items.map(i=>`<div class="card"><div class="ph"><img src="img/${i.f}.webp" alt="${esc(i.name+' in '+i.c.toLowerCase())}" loading="lazy"></div><h3>${esc(i.name)}</h3><p>${esc(i.c)}</p><p class="pr">${i.p} dh</p><a class="btn rose" href="#order" data-pick="${i.k}" data-color="${esc(i.c)}">Order</a></div>`).join('');
 
 // episodes
-const eps = [['Episode 1',"Mom's dream",'The hoodie, and a trip nobody saw coming.','ep1_still'],['Episode 2','Chkoun ghadi ywesslek?','The black balaclava. She drives herself.','ep2_still'],['Episode 3','Daba tchouf','The pink balaclava. Gas station, then checkpoint.','ep3_balaclava']];
-$('eps').innerHTML = eps.map(e=>`<a class="ep" href="https://www.instagram.com/imjustagirl_ma/" style="text-decoration:none;color:inherit"><img src="img/${e[3]}.webp" alt="${esc(e[1])}" loading="lazy"><p class="n">${e[0]} · watch on Instagram</p><h3>${esc(e[1])}</h3><p>${esc(e[2])}</p></a>`).join('');
+const eps = [['Episode 1',"Mom's dream",'The hoodie, and a trip nobody saw coming.','ep1_still','https://www.instagram.com/imjustagirl_ma/reel/DhaZSX_q8NS/'],['Episode 2','Chkoun ghadi ywesslek?','The black balaclava. She drives herself.','ep2_still','https://www.instagram.com/imjustagirl_ma/reel/Dha1KgwqR3O/'],['Episode 3','Daba tchouf','The pink balaclava. Gas station, then checkpoint.','ep3_balaclava','']];
+$('eps').innerHTML = eps.map(e=>`<a class="ep" href="${e[4]||'https://www.instagram.com/imjustagirl_ma/'}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><img src="img/${e[3]}.webp" alt="${esc(e[1])}" loading="lazy"><p class="n">${e[0]} · ${e[4]?'watch on Instagram':'coming soon on Instagram'}</p><h3>${esc(e[1])}</h3><p>${esc(e[2])}</p></a>`).join('');
 
 // social links
 $('social').insertAdjacentHTML('beforeend', SOCIAL.map(([n,u])=>u?`<a href="${esc(u)}">${n}</a>`:`<span style="display:block;padding:6px 0;color:#B89AA2">${n} · coming soon</span>`).join(''));
